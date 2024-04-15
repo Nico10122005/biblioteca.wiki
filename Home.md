@@ -1,2 +1,3 @@
 Welcome to the biblioteca wiki!
-nico è gay
+nico è gay e mangia comunisti ebrei
+
